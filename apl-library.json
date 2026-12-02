@@ -1,0 +1,18 @@
+{
+  "name": "torchmetrics",
+  "version": "1.0.0",
+  "title": "مكتبة torchmetrics للغة APL",
+  "description": "مقاييس التعلم العميق. كلمات عربية للغة APL تلف حزمة torchmetrics.",
+  "entry": "torchmetrics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "torchmetrics"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "torchmetrics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-torchmetrics"
+}
