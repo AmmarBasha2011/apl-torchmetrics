@@ -24,7 +24,7 @@ pip install torchmetrics
 
 ## الكلمات اللي بتضيفها
 
-**1102 عنصراً عربياً** (الدوال: 1075، الثوابت: 27).
+**1100 عنصراً عربياً** (الدوال: 1073، الثوابت: 27).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -387,7 +387,6 @@ pip install torchmetrics
 | `مقاييس_تورش_فونكتيونال_كلوستيرينج_وتيلس_كالكولات_كونتينجينسي_ماتريكس` | `torchmetrics.functional.clustering.utils.calculate_contingency_matrix` | دالة |
 | `مقاييس_تورش_فونكتيونال_كلوستيرينج_وتيلس_كالكولات_ينتروبي` | `torchmetrics.functional.clustering.utils.calculate_entropy` | دالة |
 | `مقاييس_تورش_فونكتيونال_كلوستيرينج_وتيلس_يس_نونيجاتيف` | `torchmetrics.functional.clustering.utils.is_nonnegative` | دالة |
-| `مقاييس_تورش_فونكتيونال_مولتيمودال_كليب_سكور_كليب_سكور` | `torchmetrics.functional.multimodal.clip_score.clip_score` | دالة |
 | `مقاييس_تورش_فونكتيونال_مولتيمودال_كليب_يقا_كليب_يماج_كواليتي_اسيسمينت` | `torchmetrics.functional.multimodal.clip_iqa.clip_image_quality_assessment` | دالة |
 | `مقاييس_تورش_فونكتيونال_مولتيمودال_لف_ليب_فيرتيكس_خطأ` | `torchmetrics.functional.multimodal.lve.lip_vertex_error` | دالة |
 | `مقاييس_تورش_فونكتيونال_نص_بليو_بليو_سكور` | `torchmetrics.functional.text.bleu.bleu_score` | دالة |
@@ -405,7 +404,6 @@ pip install torchmetrics
 | `مقاييس_تورش_فونكتيونال_نص_ويل_كلمة_ينفورماتيون_لوست` | `torchmetrics.functional.text.wil.word_information_lost` | دالة |
 | `مقاييس_تورش_فونكتيونال_نص_يد_يكستينديد_يديت_ديستانك` | `torchmetrics.functional.text.eed.extended_edit_distance` | دالة |
 | `مقاييس_تورش_فونكتيونال_نص_يديت_يديت_ديستانك` | `torchmetrics.functional.text.edit.edit_distance` | دالة |
-| `مقاييس_تورش_فونكتيونال_نص_ينفولم_ينفولم` | `torchmetrics.functional.text.infolm.infolm` | دالة |
 | `مقاييس_تورش_فونكتيونال_نومينال_بيرسون_بيرسونس_كونتينجينسي_كويفيسينت` | `torchmetrics.functional.nominal.pearson.pearsons_contingency_coefficient` | دالة |
 | `مقاييس_تورش_فونكتيونال_نومينال_بيرسون_بيرسونس_كونتينجينسي_كويفيسينت_ماتريكس` | `torchmetrics.functional.nominal.pearson.pearsons_contingency_coefficient_matrix` | دالة |
 | `مقاييس_تورش_فونكتيونال_نومينال_تستشوبروس_تستشوبروس_ت` | `torchmetrics.functional.nominal.tschuprows.tschuprows_t` | دالة |
